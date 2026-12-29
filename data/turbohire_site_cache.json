@@ -1,0 +1,65 @@
+{
+  "input_url": "https://turbohire.co",
+  "domain": "turbohire.co",
+  "company_name": "TurboHire",
+  "tagline": "AI-Powered Talent Intelligence & Recruitment Automation Platform for Enterprises",
+  "summary": "TurboHire is an enterprise AI-powered Talent Intelligence and Recruitment Experience Platform that uses Agentic AI to automate resume parsing, candidate stack-ranking, self-service interview scheduling, campus hiring, walk-in drives, and multi-stakeholder hiring workflows on top of existing HRMS systems.",
+  "key_pages": [
+    {
+      "url": "https://turbohire.co",
+      "title": "TurboHire - AI-Powered Talent Intelligence & Recruitment Automation",
+      "meta_description": "Streamline and automate enterprise hiring with Agentic AI, talent intelligence, touchless hiring journeys, and HRMS integrations.",
+      "headings": [
+        "AI-Powered Talent Intelligence & Recruitment Automation",
+        "Touchless Hiring Journeys",
+        "Campus Hiring, Walk-In Drives, Lateral & Blue/Grey-Collar Hiring",
+        "Agentic AI Super Agents",
+        "Enterprise HRMS Integrations"
+      ],
+      "text_excerpt": "TurboHire is an AI-powered Talent Intelligence and Recruitment Experience Platform built for mid-to-large enterprises handling high-volume hiring, campus drives, walk-in drives, hyper-growth lateral hiring, and blue/grey-collar recruitment. Features include automated resume parsing, candidate stack-ranking, smart recommendations, self-service scheduling, mobile-first login-less workflows via WhatsApp/SMS, multi-stakeholder collaboration, and advanced hiring analytics. Integrates natively with SAP SuccessFactors, Oracle HCM, Workday, and Darwinbox.",
+      "status_code": 200
+    },
+    {
+      "url": "https://turbohire.co/solutions",
+      "title": "Solutions | TurboHire",
+      "meta_description": "High-volume, campus, walk-in, lateral, and frontline hiring automation.",
+      "headings": [
+        "High-Volume Hiring",
+        "Campus Hiring",
+        "Walk-In Drives",
+        "White-Collar & Leadership Hiring"
+      ],
+      "text_excerpt": "Supports enterprise customers across conglomerates, healthcare, pharma, retail, D2C, global publishing, and SaaS including Tata Motors, Cipla, Britannia, Ola, Springer Nature, ClearTax, Hanu, Kauvery Hospital, Lenskart, Wakefit, and Urban Company.",
+      "status_code": 200
+    }
+  ],
+  "detected_customers": [
+    "Tata Motors",
+    "Cipla",
+    "Britannia",
+    "Ola",
+    "Springer Nature",
+    "ClearTax",
+    "Hanu",
+    "Kauvery Hospital",
+    "Lenskart",
+    "Wakefit",
+    "Urban Company"
+  ],
+  "detected_integrations": [
+    "SAP SuccessFactors",
+    "Oracle HCM",
+    "Workday",
+    "Darwinbox"
+  ],
+  "detected_features": [
+    "AI-Powered Talent Intelligence & Recruitment Automation",
+    "Agentic AI Super Agents for Resume Parsing & Candidate Stack-Ranking",
+    "Self-Service & Login-less Scheduling via WhatsApp/SMS",
+    "Campus Hiring & Walk-In Drive Automation",
+    "High-Volume Blue/Grey-Collar & Lateral Recruitment",
+    "Multi-Stakeholder Collaboration & Hiring Analytics",
+    "Native HRMS Integrations (SAP SuccessFactors, Oracle HCM, Workday, Darwinbox)"
+  ],
+  "combined_text": "TurboHire is an AI-powered Talent Intelligence and Recruitment Automation Platform built for mid-to-large enterprises. It automates resume parsing, candidate scoring and stack-ranking, similar-candidate recommendations, self-service interview scheduling, and real-time candidate communications via login-less WhatsApp/SMS workflows. TurboHire handles high-volume frontline, blue/grey-collar recruitment, walk-in drives, campus hiring, and white-collar lateral/leadership hiring. Native enterprise HRMS integrations include SAP SuccessFactors, Oracle HCM, Workday, and Darwinbox. Known enterprise customers include Tata Motors, Cipla, Britannia, Ola, Springer Nature, ClearTax, Hanu, Kauvery Hospital, Lenskart, Wakefit, and Urban Company."
+}

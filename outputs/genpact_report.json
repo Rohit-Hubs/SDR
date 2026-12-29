@@ -1,0 +1,101 @@
+{
+  "generated_at": "2026-12-25T10:56:25.909701+00:00",
+  "target_url": "https://www.genpact.com",
+  "domain": "genpact.com",
+  "company_name": "Genpact",
+  "icp": {
+    "company_name": "Genpact",
+    "product_summary": "Genpact delivers Agentic Operations – a platform that combines frontier AI agents with domain‑expert judgment and process intelligence to automate high‑volume enterprise work across finance, supply chain, insurance, banking and more.",
+    "value_proposition": "Enables large enterprises to tie AI investments directly to P&L outcomes, driving cost reduction, faster decision‑making and scalable growth while freeing staff for higher‑value insight work.",
+    "target_industries": [
+      "Banking & Capital Markets",
+      "Communications, Media & Entertainment",
+      "Consumer Goods & Retail",
+      "Life Sciences & Healthcare",
+      "High‑Tech",
+      "Insurance",
+      "Manufacturing",
+      "Software & Digital Platforms"
+    ],
+    "company_size": "Enterprise‑level organizations (>$500M annual revenue, >1,000 employees) seeking large‑scale process transformation.",
+    "geographies": [
+      "United States",
+      "United Kingdom & Western Europe",
+      "Asia‑Pacific (India, Singapore, Australia)",
+      "Canada",
+      "Germany"
+    ],
+    "buyer_personas": [
+      "Chief Operating Officer (COO)",
+      "Chief Digital Officer (CDO)",
+      "Vice President of Finance",
+      "Vice President of Supply Chain",
+      "Head of Business Process Outsourcing",
+      "Chief Information Officer (CIO)"
+    ],
+    "pain_points": [
+      "High manual processing volumes leading to slow cycle times",
+      "Difficulty linking AI/automation projects to measurable ROI",
+      "Fragmented data and siloed systems hindering end‑to‑end visibility",
+      "Regulatory and compliance burdens increasing operational risk",
+      "Scaling digital experiences while controlling cost",
+      "Limited internal AI expertise to manage large‑scale automation"
+    ],
+    "buying_triggers": [
+      "Announcement of a company‑wide digital transformation program",
+      "Mergers & acquisitions requiring integration of disparate processes",
+      "New regulatory compliance deadline or audit cycle",
+      "Launch of a new product line or market expansion demanding scalable operations",
+      "Executive mandate to achieve cost‑savings or efficiency targets"
+    ],
+    "disqualifiers": [
+      "Annual revenue below $100M",
+      "Organizations with no existing digital/IT budget or transformation roadmap",
+      "Highly classified or defense‑focused enterprises not served by Genpact",
+      "Companies that already operate a fully built‑in‑house AI automation platform at enterprise scale"
+    ],
+    "existing_customers_to_exclude": [],
+    "search_queries": [
+      "Genpact COO LinkedIn",
+      "Genpact Chief Digital Officer site:linkedin.com",
+      "Genpact VP Finance automation LinkedIn",
+      "Genpact Vice President Supply Chain site:linkedin.com",
+      "Genpact Head of Business Process Outsourcing LinkedIn",
+      "Genpact CIO digital transformation LinkedIn"
+    ],
+    "generation_method": "llm:groq"
+  },
+  "leads": [
+    {
+      "lead_id": 1,
+      "company": "Polycab India Limited",
+      "industry": "Manufacturing",
+      "person_name": "Gyan Pandey",
+      "role": "Chief Digital & Information Officer",
+      "location": "",
+      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcVdxZXpGSWhXWl9aeVBidUNzU3Y5RFc4NU5CMFN6MzV2RTlmNHNVM204ZkpXRDJoM3dlRnN1QW9sTHRnS3FjYmh2R0RIaGhLaGNRSURtREgzQjhPeGtyM2ZQTEYyems0WEpMYUJZMndXaHhNeFV1T2hzbFlLOXhuY3FaM3lJaGtEcEFlTzg5X3FLSDdpcFNTcGZRYmVVWlNqbF9sZTFrVTFWd2FwVEozbGNadlA3Zkdf?oc=5",
+      "source_type": "LinkedIn",
+      "evidence_snippet": "Gyan Pandey has been appointed as Chief Digital & Information Officer at Polycab India Limited.",
+      "icp_fit_reason": "Polycab operates in manufacturing and the CDO role aligns with Genpact's target persona for digital transformation services.",
+      "fit_score": 88,
+      "verified": true,
+      "verification_note": "Grounded in live search result URL"
+    }
+  ],
+  "outreach": [
+    {
+      "lead_id": 1,
+      "company": "Polycab India Limited",
+      "person_name": "Gyan Pandey",
+      "role": "Chief Digital & Information Officer",
+      "email_1_subject": "Congrats on your new role, Gyan – AI‑driven ops for Polycab",
+      "email_1_body": "Congratulations on your appointment as Chief Digital & Information Officer at Polycab India Limited, Gyan. At Genpact we’ve built Agentic Operations – a platform that blends frontier AI agents with domain‑expert judgment and process intelligence to automate high‑volume finance, supply‑chain and other work. It lets large manufacturers turn AI spend into measurable P&L impact, cut processing costs, speed decisions and free staff for insight work while keeping compliance tight. Could we schedule a brief call to see how this could fit Polycab’s digital agenda?\n\nThanks,\nRohith",
+      "followup_subject": "AI can tighten Polycab’s compliance reporting",
+      "followup_body": "Gyan, I wanted to share that Agentic Operations can consolidate siloed data across your finance and supply‑chain systems, delivering a single audit‑ready view. That reduces regulatory risk while still delivering the cost and speed gains we discussed. Let me know if a quick demo next week makes sense. Thanks, Rohith",
+      "personalization_hook": "Gyan’s new CDO role at Polycab makes him a prime decision‑maker for AI‑driven operational automation.",
+      "generation_method": "llm:groq"
+    }
+  ],
+  "pages_crawled": 5,
+  "notes": []
+}

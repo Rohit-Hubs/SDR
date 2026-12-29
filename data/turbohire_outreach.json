@@ -1,0 +1,122 @@
+[
+  {
+    "lead_id": 1,
+    "company": "HDFC Bank",
+    "person_name": "Vibhash Naik",
+    "role": "Chief Human Resources Officer (CHRO)",
+    "email_1_subject": "Branch + digital hiring speed after your move to HDFC Bank",
+    "email_1_body": "Hi Vibhash,\n\nMoving across from HDFC Life to lead HR at HDFC Bank means inheriting one of the highest-volume hiring engines in Indian banking — branches, relationship managers, campus batches, and digital engineering all competing for the same recruiter bandwidth.\n\nMost banks patch that gap with manual screening and email chasing for panel feedback. TurboHire layers AI candidate stack-ranking and self-service scheduling directly over existing HRMS systems, keeping governance intact without adding recruiter headcount.\n\nIf hiring velocity is on your first-year agenda, would a 15-minute briefing or a short deck be more useful?\n\nBest,\nRohith",
+    "followup_subject": "Re: Branch + digital hiring speed after your move to HDFC Bank",
+    "followup_body": "Hi Vibhash,\n\nOne angle that usually resonates with bank CHROs: regional branch managers don't want another portal login. TurboHire lets interviewers review profiles and submit feedback via mobile/WhatsApp — cutting feedback delays without touching your core HRMS.\n\nHappy to share a 2-minute walkthrough if helpful.\n\nBest,\nRohith",
+    "personalization_hook": "HDFC Life → HDFC Bank internal transition + branch/RM/campus/digital mix + zero-login regional manager feedback.",
+    "generation_method": "rewritten-verified"
+  },
+  {
+    "lead_id": 2,
+    "company": "Nestlé India",
+    "person_name": "Nitu Bhushan",
+    "role": "Head of Human Resources",
+    "email_1_subject": "Factory, field sales & campus funnels at Nestlé India",
+    "email_1_body": "Hi Nitu,\n\nCongratulations on joining Nestlé India from Pernod Ricard South Asia.\n\nFMCG hiring rarely breaks because of one role — it breaks because factory drives, field-sales churn, and campus cohorts all run on different timelines while recruiters track everything in spreadsheets. Enterprises like Britannia use TurboHire to run campus, walk-in, and lateral hiring inside one automated workflow with AI shortlisting.\n\nAre you looking at simplifying hiring orchestration as part of your 2026 priorities at Nestlé?\n\nBest,\nRohith",
+    "followup_subject": "Re: Factory, field sales & campus funnels at Nestlé India",
+    "followup_body": "Hi Nitu,\n\nSharing one concrete thought from other Indian FMCG teams: candidate drop-off in plant and field-sales hiring usually spikes during scheduling lag, not sourcing.\n\nI put together a 1-page FMCG hiring flow map showing how self-service scheduling closes that gap — want me to send it?\n\nBest,\nRohith",
+    "personalization_hook": "Pernod Ricard South Asia → Nestlé India transition + FMCG plant/field/campus split + Britannia peer proof + scheduling-lag insight.",
+    "generation_method": "rewritten-verified"
+  },
+  {
+    "lead_id": 3,
+    "company": "Biocon",
+    "person_name": "Naveen Narayanan",
+    "role": "Chief Human Resources Officer (CHRO)",
+    "email_1_subject": "Unifying Biocon + Biocon Biologics hiring workflows",
+    "email_1_body": "Hi Naveen,\n\nAfter 4+ years shaping HR at Biocon Biologics, stepping into the group CHRO seat puts both specialized biopharma R&D/regulatory roles and high-volume plant hiring under one roof.\n\nWhere group-level HR teams usually feel friction is inconsistent hiring-manager turnaround across business units. Pharma peers like Cipla use TurboHire as a unified AI layer — keeping multi-stage approvals rigorous for niche scientific roles while automating screening and scheduling for bulk mandates.\n\nWorth exchanging notes on how you're standardizing TA across Biocon?\n\nBest,\nRohith",
+    "followup_subject": "Re: Unifying Biocon + Biocon Biologics hiring workflows",
+    "followup_body": "Hi Naveen,\n\nRather than suggesting a full ATS overhaul, most pharma groups start with TurboHire on one high-pain funnel (like plant or quality hiring) right alongside their existing HRMS.\n\nShould I send a brief pharma benchmark summary for your team?\n\nBest,\nRohith",
+    "personalization_hook": "Biocon Biologics (4+ yrs) → Biocon Group CHRO + R&D/regulatory vs. plant split + start-with-one-funnel pharma wedge.",
+    "generation_method": "rewritten-verified"
+  },
+  {
+    "lead_id": 4,
+    "company": "Dr. Reddy's Laboratories",
+    "person_name": "Sanjay Sharma",
+    "role": "Chief Human Resources Officer (CHRO)",
+    "email_1_subject": "Cycle-time view of hiring at Dr. Reddy's",
+    "email_1_body": "Hi Sanjay,\n\nGoing from Global Head of Operations to CHRO at Dr. Reddy's gives you a rare lens: most hiring delays look like classic throughput bottlenecks — manual screening queues, scheduling handoffs, and slow panel feedback.\n\nWe build TurboHire right here in Hyderabad. Teams like Cipla and Tata Motors use it to strip out manual recruiter toil and track exact requisition cycle time end-to-end on top of Workday, SAP, or Oracle.\n\nWould you be up for a 15-minute coffee in Hyderabad or a quick call to compare notes on cutting time-to-fill?\n\nBest,\nRohith",
+    "followup_subject": "Re: Cycle-time view of hiring at Dr. Reddy's",
+    "followup_body": "Hi Sanjay,\n\nOps leaders usually ask one question first: 'Where does the time actually leak?' TurboHire's funnel analytics surfaces stage-by-stage drop-offs between hiring managers, interviewers, and candidates automatically.\n\nHappy to send a sample 3-slide analytics view — no call needed.\n\nBest,\nRohith",
+    "personalization_hook": "Global Head of Operations → CHRO framing + Hyderabad coffee/local tie + stage-by-stage throughput analytics.",
+    "generation_method": "rewritten-verified"
+  },
+  {
+    "lead_id": 5,
+    "company": "Max Healthcare",
+    "person_name": "Umesh Gupta",
+    "role": "Group Director & Chief Human Resources Officer",
+    "email_1_subject": "Stopping nursing & clinical candidate drop-off at Max",
+    "email_1_body": "Hi Umesh,\n\nHaving led people strategy across Max Healthcare, Fortis, and Radiant Life Care, you know how unforgiving hospital hiring is: wait three days for a department head to review a nursing or paramedical shortlist, and the candidate joins another hospital.\n\nKauvery Hospital uses TurboHire to automate high-volume clinical screening and capture interviewer approvals right from mobile/WhatsApp — no desktop ATS login required for busy doctors or unit heads.\n\nIs speeding up unit-level clinical hiring a priority for your regional HR teams this quarter?\n\nBest,\nRohith",
+    "followup_subject": "Re: Stopping nursing & clinical candidate drop-off at Max",
+    "followup_body": "Hi Umesh,\n\nThe biggest win hospitals report isn't just faster screening — it's freeing unit HR teams from chasing doctors and matrons for interview feedback.\n\nGlad to forward a 1-page note on how Kauvery Hospital runs that workflow if you'd like to pass it to your TA lead.\n\nBest,\nRohith",
+    "personalization_hook": "Max + Fortis + Radiant Life Care career context + 3-day nursing drop-off pain + Kauvery Hospital proof.",
+    "generation_method": "rewritten-verified"
+  },
+  {
+    "lead_id": 6,
+    "company": "Avenue Supermarts (DMart)",
+    "person_name": "Pallavi Bakshi",
+    "role": "Group Chief Human Resources Officer (CHRO)",
+    "email_1_subject": "DMart store walk-ins (and a quick Cipla note)",
+    "email_1_body": "Hi Pallavi,\n\nSince you previously served as Chief Talent Officer at Cipla — one of TurboHire's enterprise customers — you may already be familiar with how our AI screening cuts down high-volume recruiter effort.\n\nAt DMart, the challenge is even more immediate: frontline store hires and walk-in drives across hundreds of locations can't wait on desktop portals or manual spreadsheets. Retail and high-volume teams like Lenskart and Urban Company use TurboHire's QR walk-in registration and WhatsApp self-scheduling to keep offers moving before candidates drop off.\n\nWould it make sense to reconnect for 10 minutes on applying that at DMart's store scale?\n\nBest,\nRohith",
+    "followup_subject": "Re: DMart store walk-ins (and a quick Cipla note)",
+    "followup_body": "Hi Pallavi,\n\nWhen we built walk-in automation for high-footfall retail drives, the biggest time saver for store managers was automated candidate check-in, instant screening, and slot booking on the candidate's phone.\n\nHappy to drop a 2-minute walk-in flow video here if you'd prefer a quick skim.\n\nBest,\nRohith",
+    "personalization_hook": "Verified Cipla CTO background (existing TurboHire customer!) + DMart walk-in/store scale + Lenskart/Urban Company proof.",
+    "generation_method": "rewritten-verified"
+  },
+  {
+    "lead_id": 7,
+    "company": "Lupin",
+    "person_name": "Yashwant Mahadik",
+    "role": "President – Global Human Resources",
+    "email_1_subject": "One hiring layer across Lupin's plant, diagnostics & R&D teams",
+    "email_1_body": "Hi Yashwant,\n\nLupin's talent footprint spans very different speeds — high-volume manufacturing and diagnostics hiring alongside highly specialized R&D and global corporate roles.\n\nRunning those on separate processes creates blind spots in hiring velocity and candidate quality. TurboHire gives global HR leaders a single AI-powered orchestration layer — automated shortlisting, multi-stage approvals, and real-time analytics across units — without ripping out your existing HRMS.\n\nWho on your global HR team owns TA technology decisions so I can share the right brief?\n\nBest,\nRohith",
+    "followup_subject": "Re: One hiring layer across Lupin's plant, diagnostics & R&D teams",
+    "followup_body": "Hi Yashwant,\n\nTotally understand if this sits with your TA or HRIS lead. If you point me to the right person, I'll send them a concise 1-page architecture overview built for multi-unit pharma enterprises.\n\nBest,\nRohith",
+    "personalization_hook": "Lupin's multi-unit speed split (plant/diagnostics vs. R&D/global) + smart referral CTA suited to a global President of HR.",
+    "generation_method": "rewritten-verified"
+  },
+  {
+    "lead_id": 8,
+    "company": "Redington India",
+    "person_name": "Sangeetha Sivaraj",
+    "role": "Head of Talent Acquisition, India Distribution Business",
+    "email_1_subject": "Congrats on Redington — Philips GBS rigor meets distribution hiring",
+    "email_1_body": "Hi Sangeetha,\n\nCongratulations on stepping in as Head of TA for Redington's India Distribution Business after four years building TA and people partnering at Philips GBS.\n\nDistribution hiring brings a different headache than GBS — geographically spread sales and operations managers, urgent replacements, and constant panel coordination. TurboHire automates resume stack-ranking, self-service scheduling, and login-less manager feedback so your TA team spends time closing candidates, not chasing calendars.\n\nHow are you thinking about TA automation in your first 6–12 months at Redington?\n\nBest,\nRohith",
+    "followup_subject": "Re: Congrats on Redington — Philips GBS rigor meets distribution hiring",
+    "followup_body": "Hi Sangeetha,\n\nOne quick win new TA heads often grab in quarter one: removing manual screening + scheduling back-and-forth for regional sales requisitions. It usually shows measurable recruiter hours saved within weeks.\n\nHappy to show you a 2-minute example if that's on your roadmap.\n\nBest,\nRohith",
+    "personalization_hook": "Verified Jan 2026 appointment + 4+ years at Philips GBS contrast against distributed sales/ops hiring.",
+    "generation_method": "rewritten-verified"
+  },
+  {
+    "lead_id": 9,
+    "company": "Wipro",
+    "person_name": "Madhu Menon",
+    "role": "Global Head and VP – Talent Acquisition",
+    "email_1_subject": "Taking screening & campus coordination toil off Wipro's TA team",
+    "email_1_body": "Hi Madhu,\n\nAt Wipro's global hiring scale, manual inefficiencies don't just cost hours — small delays in resume screening, campus cohort orchestration, or panel scheduling compound into thousands of lost recruiter hours every quarter.\n\nTurboHire applies agentic AI directly across enterprise TA funnels — ranking incoming applicants, matching past silver-medalists to new requisitions, and automating self-service scheduling for campus and lateral drives.\n\nIf you're piloting AI recruitment automation this year, I'd love to share where enterprise teams see the fastest ROI.\n\nBest,\nRohith",
+    "followup_subject": "Re: Taking screening & campus coordination toil off Wipro's TA team",
+    "followup_body": "Hi Madhu,\n\nOne underused lever in large IT services TA: re-engaging existing silver-medalist profiles before paying for fresh sourcing. TurboHire's recommendation engine surfaces strong past applicants automatically for new JDs.\n\nWant a 1-page breakdown of how that works at scale?\n\nBest,\nRohith",
+    "personalization_hook": "Global IT services volume math + fresh follow-up angle on silver-medalist rediscovery instead of a generic bump.",
+    "generation_method": "rewritten-verified"
+  },
+  {
+    "lead_id": 10,
+    "company": "HighRadius",
+    "person_name": "Abhinav Mishra",
+    "role": "Vice President – Talent Acquisition",
+    "email_1_subject": "Icertis → HighRadius: scaling Hyderabad SaaS & campus hiring",
+    "email_1_body": "Hi Abhinav,\n\nCongratulations on joining HighRadius as VP of TA after Icertis.\n\nYou already know the enterprise SaaS hiring squeeze — engineering, product, sales, and large campus cohorts running simultaneously with high hiring-bar expectations. Right down the road in Hyderabad, we help high-growth tech teams like ClearTax and Springer Nature automate resume ranking, interview scheduling, and hiring-manager feedback inside one flow.\n\nWould you be up for a quick 15-minute chat or coffee nearby in Hyderabad?\n\nBest,\nRohith",
+    "followup_subject": "Re: Icertis → HighRadius: scaling Hyderabad SaaS & campus hiring",
+    "followup_body": "Hi Abhinav,\n\nWhen SaaS TA teams scale campus + lateral funnels side by side, candidate drop-off usually happens between screening and round-one scheduling. Self-service slot booking cuts that gap drastically.\n\nHappy to share a 2-minute product peek tailored for SaaS TA leaders.\n\nBest,\nRohith",
+    "personalization_hook": "Icertis → HighRadius move + Hyderabad local coffee option + ClearTax/Springer Nature peer proof + round-1 scheduling angle.",
+    "generation_method": "rewritten-verified"
+  }
+]
